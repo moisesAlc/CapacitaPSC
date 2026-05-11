@@ -1,5 +1,7 @@
 # Exercício de Lógica Proposicional
 
+Nome aluno(a): 
+
 **Considere os seguintes valores lógicos:**
 V(a) = V
 V(b) = V
